@@ -1,5 +1,5 @@
 
-//                          ************** STAR PATTEERN PROBLEM NO 7.(square pattern)**************
+//                          ************** STAR PATTERN PROBLEM NO - 7 **************
 
 
 #include <iostream>
